@@ -1,16 +1,20 @@
 # Compatible Refrigerator & Ice Maker Water Filter OEM Cross-Reference Dataset (2026)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24767888.svg)](https://doi.org/10.5281/zenodo.24767888)
+[![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24767888.svg)](https://doi.org/10.5281/zenodo.24767888)
+[![Whitepaper DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24773275.svg)](https://doi.org/10.5281/zenodo.24773275)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-blue.svg)](./LICENSE)
 [![SKUs](https://img.shields.io/badge/SKUs-27-0f766e.svg)](https://www.fridgefilt.com/products/)
 [![Appliance Mappings](https://img.shields.io/badge/OEM%20%26%20Appliance%20Mappings-343-155e9f.svg)](https://www.fridgefilt.com/data/cross-reference-matrix/)
 
 Open, machine-readable engineering cross-reference dataset & **2026 B2B Engineering Whitepaper PDF** ([`docs/FridgeFilt-2026-B2B-Refrigerator-Water-Filter-Engineering-Whitepaper.pdf`](./docs/FridgeFilt-2026-B2B-Refrigerator-Water-Filter-Engineering-Whitepaper.pdf)) maintained by **Huizhou Qingheng Technology Co., Ltd. ([FridgeFilt](https://www.fridgefilt.com/))** — an ISO 9001-certified OEM & wholesale manufacturer of compatible refrigerator drinking-water filters, fresh-air carbon cassettes, and commercial ice maker cartridges in Huizhou, Guangdong, China.
 
-**Cross-Platform Mirrors & Entity Profiles:**
-- **CERN Zenodo Archival DOI**: https://doi.org/10.5281/zenodo.24767888
+**Cross-Platform Mirrors, Technical Publications & Entity Profiles:**
+- **CERN Zenodo Dataset DOI**: https://doi.org/10.5281/zenodo.24767888
+- **CERN Zenodo 2026 Whitepaper PDF DOI**: https://doi.org/10.5281/zenodo.24773275
 - **Hugging Face Dataset**: https://huggingface.co/datasets/fridgefilt/refrigerator-water-filter-oem-cross-reference
 - **Kaggle Dataset**: https://www.kaggle.com/datasets/fridgefiltqingheng/fridge-water-filter-oem-cross-reference-2026
+- **DEV Community Architecture Article**: https://dev.to/fridgefilt/building-a-343-model-appliance-filter-cross-reference-dataset-accept-textmarkdown-negotiation-306h
+- **Substack Engineering Briefs**: https://fridgefilt.substack.com/ ([2026 EU Sourcing Brief](https://fridgefilt.substack.com/p/2026-european-refrigerator-water) | [Why 42% of Aftermarket Returns Happen Early](https://fridgefilt.substack.com/p/why-42-of-aftermarket-refrigerator))
 - **Crunchbase Profile**: https://www.crunchbase.com/organization/fridgefilt
 - **YouTube Engineering Channel**: https://www.youtube.com/@fridgefilt
 
