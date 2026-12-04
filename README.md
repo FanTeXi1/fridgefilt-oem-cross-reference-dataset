@@ -9,6 +9,8 @@
 Open, machine-readable engineering cross-reference dataset & **2026 B2B Engineering Whitepaper PDF** ([`docs/FridgeFilt-2026-B2B-Refrigerator-Water-Filter-Engineering-Whitepaper.pdf`](./docs/FridgeFilt-2026-B2B-Refrigerator-Water-Filter-Engineering-Whitepaper.pdf)) maintained by **Huizhou Qingheng Technology Co., Ltd. ([FridgeFilt](https://www.fridgefilt.com/))** — an ISO 9001-certified OEM & wholesale manufacturer of compatible refrigerator drinking-water filters, fresh-air carbon cassettes, and commercial ice maker cartridges in Huizhou, Guangdong, China.
 
 **Cross-Platform Mirrors, Technical Publications & Entity Profiles:**
+- **Interactive GitHub Pages Data Portal**: https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/
+- **Open-Source JS/TS Validator & CBM CLI (`oem-water-filter-validator`)**: https://github.com/FanTeXi1/oem-water-filter-validator (Live Demo: https://fantexi1.github.io/oem-water-filter-validator/)
 - **CERN Zenodo Dataset DOI**: https://doi.org/10.5281/zenodo.24767888
 - **CERN Zenodo 2026 Whitepaper PDF DOI**: https://doi.org/10.5281/zenodo.24773275
 - **Hugging Face Dataset**: https://huggingface.co/datasets/fridgefilt/refrigerator-water-filter-oem-cross-reference

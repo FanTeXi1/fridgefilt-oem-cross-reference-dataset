@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/sitemap.xml

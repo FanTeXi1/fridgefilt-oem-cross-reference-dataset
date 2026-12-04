@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Refrigerator Water Filter OEM Cross-Reference &amp; QC Dataset (v2026.12) | GitHub Data Portal</title>
+  <meta name="description" content="CC-BY-4.0 open engineering dataset of 27 compatible refrigerator water, inline, RFID, ice maker &amp; air filter SKUs across 343 OEM appliance mappings (JSON, CSV &amp; Whitepaper DOI).">
+  <meta name="robots" content="index,follow,max-snippet:-1">
+  <link rel="canonical" href="https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/">
+  <link rel="describedby" href="https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/llms.txt">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","@id":"https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/#dataset","name":"Open Refrigerator & Ice Maker Water Filter OEM Cross-Reference & QC Benchmark Dataset (v2026.12.1)","description":"Open CC-BY-4.0 engineering dataset mapping 27 aftermarket refrigerator water, external 1/4-inch inline, RFID, commercial ice maker, under-sink, and cabin air filter SKUs across 343 appliance and OEM part codes with master carton CBM and 5-stage hydrostatic QC benchmarks.","url":"https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/","isAccessibleForFree":true,"version":"2026.12.1","dateModified":"2026-12-04","license":"https://creativecommons.org/licenses/by/4.0/","identifier":"https://doi.org/10.5281/zenodo.24767888","sameAs":["https://www.fridgefilt.com/data/cross-reference-matrix/","https://doi.org/10.5281/zenodo.24767888","https://doi.org/10.5281/zenodo.24773275","https://github.com/FanTeXi1/fridgefilt-oem-cross-reference-dataset","https://huggingface.co/datasets/fridgefilt/refrigerator-water-filter-oem-cross-reference","https://www.kaggle.com/datasets/fridgefiltqingheng/fridge-water-filter-oem-cross-reference-2026"],"creator":{"@type":["Organization","Manufacturer"],"name":"FridgeFilt (Huizhou Qingheng Technology Co., Ltd.)","url":"https://www.fridgefilt.com/"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/data/fridgefilt-cross-reference-2026.json"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/data/fridgefilt-cross-reference-2026.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/data/filter-finder-index.json"},{"@type":"DataDownload","encodingFormat":"application/pdf","contentUrl":"https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/docs/FridgeFilt-2026-B2B-Refrigerator-Water-Filter-Engineering-Whitepaper.pdf"}]}</script>
+  <style>
+    :root { --brand: #155e9f; --bg: #f8fafc; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    .wrap { max-width: 1220px; margin: 0 auto; padding: 24px 20px 64px; }
+    header { background: #fff; border-bottom: 3px solid var(--brand); padding: 32px 0; }
+    header .wrap { padding-top: 0; padding-bottom: 0; }
+    .eyebrow { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: var(--brand); }
+    h1 { font-size: clamp(26px, 3.6vw, 40px); line-height: 1.18; margin: 10px 0 14px; }
+    h2 { font-size: 22px; margin: 36px 0 12px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+    .lead { max-width: 880px; color: var(--muted); font-size: 17px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; font-weight: 700; font-size: 14px; text-decoration: none; border: 1px solid var(--brand); }
+    .btn.primary { background: var(--brand); color: #fff; }
+    .btn.secondary { background: #fff; color: var(--brand); }
+    .bluf { margin-top: 22px; background: #ecfeff; border: 1px solid #a5f3fc; border-radius: 12px; padding: 16px 18px; font-size: 14px; }
+    .search-box { width: 100%; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; margin: 12px 0 16px; }
+    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    th, td { padding: 11px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    thead th { background: #f1f5f9; font-weight: 700; }
+    a { color: var(--brand); }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+    .badge.rfid { background: #dbeafe; color: #1e40af; }
+    .badge.mech { background: #f1f5f9; color: #334155; }
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); margin-top: 14px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Open B2B Engineering Dataset · CC BY 4.0 · Zenodo DOI 10.5281/zenodo.24767888</div>
+      <h1>Compatible Refrigerator &amp; Ice Maker Water Filter OEM Cross-Reference Matrix (2026)</h1>
+      <p class="lead">Machine-readable specification, connector-boundary, and master-carton logistics repository maintained by <strong>Huizhou Qingheng Technology Co., Ltd. (<a href="https://www.fridgefilt.com/">FridgeFilt</a>)</strong>—covering <strong>27 published B2B SKUs</strong> and <strong>343 appliance &amp; OEM part mappings</strong> across EN, ES, DE, and FR markets.</p>
+      <div class="actions">
+        <a class="btn primary" href="./data/fridgefilt-cross-reference-2026.csv" download>Download 27-SKU CSV</a>
+        <a class="btn secondary" href="./data/fridgefilt-cross-reference-2026.json">27-SKU JSON Feed</a>
+        <a class="btn secondary" href="./data/filter-finder-index.json">343-Model Finder JSON</a>
+        <a class="btn secondary" href="./docs/FridgeFilt-2026-B2B-Refrigerator-Water-Filter-Engineering-Whitepaper.pdf">2026 Whitepaper PDF (DOI)</a>
+        <a class="btn secondary" href="https://www.fridgefilt.com/filter-finder/">Interactive Web Finder ↗</a>
+        <a class="btn secondary" href="https://fantexi1.github.io/oem-water-filter-validator/">Open-Source Validator &amp; CBM Tool ↗</a>
+      </div>
+      <div class="bluf" data-geo-answer>
+        <strong>Quick Engineering Summary:</strong> All 27 SKUs are manufactured in Huizhou, China (ISO 9001 QMS) with virgin BPA-free polypropylene housings, 0.5-micron sintered coconut-shell carbon blocks (component documentation aligned to NSF/ANSI 42, 53 &amp; 372 scope), and 100% inline 80–120 PSI pressure-decay leak inspection. Standard neutral wholesale MOQ is <strong>180 pcs/SKU</strong>; custom private-label retail boxes start at <strong>1,000 pcs/SKU</strong> (14-day printed sample dispatch).
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>1. Filter 27 Published Wholesale &amp; OEM SKUs</h2>
+      <label for="sku-filter"><strong>Instant filter by OEM code, brand, or application (e.g. RPWFE, EDR5RXD1, 46-9980, BL9808, 644845, ICE2):</strong></label>
+      <input id="sku-filter" class="search-box" type="search" placeholder="Type part code, brand, RFID, inline, under-sink...">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Model / SKU ID</th>
+              <th scope="col">Brand &amp; Application</th>
+              <th scope="col">Auth Type</th>
+              <th scope="col">Dimensions &amp; Weight</th>
+              <th scope="col">Capacity &amp; Flow</th>
+              <th scope="col">Master Carton &amp; FOB</th>
+              <th scope="col">Compatible OEM Aliases &amp; Specs</th>
+            </tr>
+          </thead>
+          <tbody id="sku-tbody">
+            <tr data-row="ept ept frigidaire ept eptwfu01 puresource ultra ii eptwfu01c 012505454226">
+      <td><strong><a href="https://www.fridgefilt.com/products/ept-compatible-refrigerator-water-filter/">EPT</a></strong><br><small>EPT</small></td>
+      <td>Frigidaire<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>229 x 55 mm (9.0 x 2.16 in)<br><small>220 g (0.48 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (58x42x39 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>EPT, EPTWFU01, PureSource Ultra II, EPTWFU01C, 012505454226<br><small><a href="https://www.fridgefilt.com/md/products/ept-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-ept/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="ge-fqk2j ge fqk2j ge fqk2j">
+      <td><strong><a href="https://www.fridgefilt.com/products/ge-fqk2j-compatible-refrigerator-water-filter/">GE FQK2J</a></strong><br><small>GE-FQK2J</small></td>
+      <td>GE<br><small>Under-Sink Dual-Stage Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>254 x 66 mm (10.0 x 2.6 in)<br><small>295 g (0.65 lb)</small></td>
+      <td>300 gallons (1,135 liters) per set<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (58x44x39 cm)<br><small>FOB ref US$7.90+</small></td>
+      <td>FQK2J<br><small><a href="https://www.fridgefilt.com/md/products/ge-fqk2j-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-ge-fqk2j/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="ge-mwf ge mwf ge mwf">
+      <td><strong><a href="https://www.fridgefilt.com/products/ge-mwf-compatible-refrigerator-water-filter/">GE MWF</a></strong><br><small>GE-MWF</small></td>
+      <td>GE<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>132 x 84 mm (5.2 x 3.3 in)<br><small>250 g (0.55 lb)</small></td>
+      <td>300 gallons (1,135 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (58x45x40 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>MWF<br><small><a href="https://www.fridgefilt.com/md/products/ge-mwf-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-ge-mwf/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="ultrawf ultrawf frigidaire ultrawf">
+      <td><strong><a href="https://www.fridgefilt.com/products/ultrawf-compatible-refrigerator-water-filter/">ULTRAWF</a></strong><br><small>ULTRAWF</small></td>
+      <td>Frigidaire<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>264 x 55 mm (10.4 x 2.16 in)<br><small>225 g (0.50 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (60x46x41 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>ULTRAWF<br><small><a href="https://www.fridgefilt.com/md/products/ultrawf-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-ultrawf/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="wf3cb wf3cb frigidaire wf3cb">
+      <td><strong><a href="https://www.fridgefilt.com/products/wf3cb-compatible-refrigerator-water-filter/">WF3CB</a></strong><br><small>WF3CB</small></td>
+      <td>Frigidaire<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>228 x 55 mm (9.0 x 2.16 in)<br><small>205 g (0.45 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (60x46x40 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>WF3CB<br><small><a href="https://www.fridgefilt.com/md/products/wf3cb-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-wf3cb/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="da97-17376b da97-17376b samsung da97-17376b">
+      <td><strong><a href="https://www.fridgefilt.com/products/da97-17376b-compatible-refrigerator-water-filter/">DA97-17376B</a></strong><br><small>DA97-17376B</small></td>
+      <td>Samsung<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>225 x 54 mm (8.85 x 2.13 in)<br><small>240 g (0.53 lb)</small></td>
+      <td>300 gallons (1,135 liters)<br><small>0.66 GPM (2.50 L/min)</small></td>
+      <td>80 pcs (59x44x40 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>DA97-17376B<br><small><a href="https://www.fridgefilt.com/md/products/da97-17376b-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-da97-17376b/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="da29-20b da29-20b samsung da29-20b">
+      <td><strong><a href="https://www.fridgefilt.com/products/da29-20b-compatible-refrigerator-water-filter/">DA29-20B</a></strong><br><small>DA29-20B</small></td>
+      <td>Samsung<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>226 x 53 mm (8.9 x 2.1 in)<br><small>235 g (0.52 lb)</small></td>
+      <td>300 gallons (1,135 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (60x46x41 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>DA29-20B<br><small><a href="https://www.fridgefilt.com/md/products/da29-20b-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-da29-20b/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="whirlpool-filter-1 filter 1 whirlpool / everydrop filter 1">
+      <td><strong><a href="https://www.fridgefilt.com/products/filter-1-compatible-refrigerator-water-filter/">Filter 1</a></strong><br><small>WHIRLPOOL-FILTER-1</small></td>
+      <td>Whirlpool / EveryDrop<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>185 x 51 mm (7.28 x 2.0 in)<br><small>185 g (0.41 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (56x44x39 cm)<br><small>FOB ref US$2.95+</small></td>
+      <td>Filter 1<br><small><a href="https://www.fridgefilt.com/md/products/filter-1-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-filter-1/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="everydrop-1 everydrop 1 whirlpool / everydrop everydrop 1">
+      <td><strong><a href="https://www.fridgefilt.com/products/everydrop-1-compatible-refrigerator-water-filter/">EveryDrop 1</a></strong><br><small>EVERYDROP-1</small></td>
+      <td>Whirlpool / EveryDrop<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>185 x 51 mm (7.28 x 2.0 in)<br><small>185 g (0.41 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (56x44x39 cm)<br><small>FOB ref US$2.95+</small></td>
+      <td>EveryDrop 1<br><small><a href="https://www.fridgefilt.com/md/products/everydrop-1-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-everydrop-1/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="everydrop-2 everydrop 2 whirlpool / everydrop everydrop 2">
+      <td><strong><a href="https://www.fridgefilt.com/products/everydrop-2-compatible-refrigerator-water-filter/">EveryDrop 2</a></strong><br><small>EVERYDROP-2</small></td>
+      <td>Whirlpool / EveryDrop<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>183 x 51 mm (7.2 x 2.0 in)<br><small>190 g (0.42 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (57x43x39 cm)<br><small>FOB ref US$2.95+</small></td>
+      <td>EveryDrop 2<br><small><a href="https://www.fridgefilt.com/md/products/everydrop-2-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-everydrop-2/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="everydrop-4 everydrop 4 whirlpool / everydrop everydrop 4">
+      <td><strong><a href="https://www.fridgefilt.com/products/everydrop-4-compatible-refrigerator-water-filter/">EveryDrop 4</a></strong><br><small>EVERYDROP-4</small></td>
+      <td>Whirlpool / EveryDrop<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>204 x 56 mm (8.03 x 2.2 in)<br><small>210 g (0.46 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (57x43x40 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>EveryDrop 4<br><small><a href="https://www.fridgefilt.com/md/products/everydrop-4-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-everydrop-4/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="lg-lt1000p lt-1000p lg lt1000p lt1000pc lt1000pcs adq74793501 adq74793502 mdj64844601 kenmore 46-9980">
+      <td><strong><a href="https://www.fridgefilt.com/products/lg-lt1000p-compatible-refrigerator-water-filter/">LT-1000P</a></strong><br><small>LG-LT1000P</small></td>
+      <td>LG<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>178 x 45 mm (7.0 x 1.77 in)<br><small>165 g (0.36 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (52x40x36 cm)<br><small>FOB ref US$2.95+</small></td>
+      <td>LT1000P, LT1000PC, LT1000PCS, ADQ74793501, ADQ74793502, MDJ64844601, Kenmore 46-9980<br><small><a href="https://www.fridgefilt.com/md/products/lg-lt1000p-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-lg-lt1000p/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="ge-rpwfe ge-rpwfe ge rpwfe rpwf">
+      <td><strong><a href="https://www.fridgefilt.com/products/ge-rpwfe-compatible-refrigerator-water-filter/">GE-RPWFE</a></strong><br><small>GE-RPWFE</small></td>
+      <td>GE<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge rfid">RFID Chip</span></td>
+      <td>248 x 51 mm (9.75 x 2.0 in)<br><small>235 g (0.52 lb)</small></td>
+      <td>300 gallons (1,135 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (55x42x37 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>RPWFE, RPWF<br><small><a href="https://www.fridgefilt.com/md/products/ge-rpwfe-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-ge-rpwfe/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="ge-xwfe ge-xwfe ge xwfe xwf">
+      <td><strong><a href="https://www.fridgefilt.com/products/ge-xwfe-compatible-refrigerator-water-filter/">GE-XWFE</a></strong><br><small>GE-XWFE</small></td>
+      <td>GE<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge rfid">RFID Chip</span></td>
+      <td>163 x 51 mm (6.4 x 2.0 in)<br><small>185 g (0.41 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (55x42x37 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>XWFE, XWF<br><small><a href="https://www.fridgefilt.com/md/products/ge-xwfe-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-ge-xwfe/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="everydrop-3 everydrop 3 whirlpool / everydrop everydrop 3 edr3rxd1 4396841 4396710 filter 3 kenmore 46-9083 46-9030">
+      <td><strong><a href="https://www.fridgefilt.com/products/everydrop-3-compatible-refrigerator-water-filter/">EveryDrop 3</a></strong><br><small>EVERYDROP-3</small></td>
+      <td>Whirlpool / EveryDrop<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>254 x 55 mm (10.0 x 2.16 in)<br><small>220 g (0.49 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (58x44x40 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>EveryDrop 3, EDR3RXD1, 4396841, 4396710, Filter 3, Kenmore 46-9083, 46-9030<br><small><a href="https://www.fridgefilt.com/md/products/everydrop-3-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-everydrop-3/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="frigidaire-fppwfu01 fppwfu01 frigidaire fppwfu01 purepour pwf-1 eppwfu01">
+      <td><strong><a href="https://www.fridgefilt.com/products/frigidaire-fppwfu01-compatible-refrigerator-water-filter/">FPPWFU01</a></strong><br><small>FRIGIDAIRE-FPPWFU01</small></td>
+      <td>Frigidaire<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>225 x 56 mm (8.86 x 2.2 in)<br><small>215 g (0.47 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.65 GPM (2.46 L/min)</small></td>
+      <td>80 pcs (58x43x39 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>FPPWFU01, PurePour PWF-1, EPPWFU01<br><small><a href="https://www.fridgefilt.com/md/products/frigidaire-fppwfu01-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-frigidaire-fppwfu01/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="whirlpool-ice2 ice2 whirlpool / everydrop ice2 f2wc9i1 w10565350 w10480323">
+      <td><strong><a href="https://www.fridgefilt.com/products/whirlpool-ice2-compatible-ice-maker-water-filter/">ICE2</a></strong><br><small>WHIRLPOOL-ICE2</small></td>
+      <td>Whirlpool / EveryDrop<br><small>Undercounter Ice Maker Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>206 x 55 mm (8.1 x 2.16 in)<br><small>225 g (0.50 lb)</small></td>
+      <td>2,000 gallons (7,570 liters)<br><small>0.75 GPM (2.84 L/min)</small></td>
+      <td>60 pcs (56x42x38 cm)<br><small>FOB ref US$2.95+</small></td>
+      <td>ICE2, F2WC9I1, W10565350, W10480323<br><small><a href="https://www.fridgefilt.com/md/products/whirlpool-ice2-compatible-ice-maker-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-whirlpool-ice2/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="lg-lt700p lt-700p lg lt700p lt700pc adq36006101 adq36006102 kenmore 46-9690">
+      <td><strong><a href="https://www.fridgefilt.com/products/lg-lt700p-compatible-refrigerator-water-filter/">LT-700P</a></strong><br><small>LG-LT700P</small></td>
+      <td>LG<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>142 x 51 mm (5.6 x 2.0 in)<br><small>175 g (0.39 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (54x42x34 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>LT700P, LT700PC, ADQ36006101, ADQ36006102, Kenmore 46-9690<br><small><a href="https://www.fridgefilt.com/md/products/lg-lt700p-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-lg-lt700p/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="lg-lt800p lt-800p lg lt800p lt800pc adq73613401 adq73613402 kenmore 46-9490">
+      <td><strong><a href="https://www.fridgefilt.com/products/lg-lt800p-compatible-refrigerator-water-filter/">LT-800P</a></strong><br><small>LG-LT800P</small></td>
+      <td>LG<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>175 x 43 mm (6.9 x 1.7 in)<br><small>140 g (0.31 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (52x40x35 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>LT800P, LT800PC, ADQ73613401, ADQ73613402, Kenmore 46-9490<br><small><a href="https://www.fridgefilt.com/md/products/lg-lt800p-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-lg-lt800p/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="samsung-da29-00003g da29-00003g samsung da29-00003g da29-00003f da29-00003b hafin2 hafin1">
+      <td><strong><a href="https://www.fridgefilt.com/products/samsung-da29-00003g-compatible-refrigerator-water-filter/">DA29-00003G</a></strong><br><small>SAMSUNG-DA29-00003G</small></td>
+      <td>Samsung<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>150 x 89 mm (5.9 x 3.5 in)<br><small>310 g (0.68 lb)</small></td>
+      <td>300 gallons (1,135 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>60 pcs (59x45x41 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>DA29-00003G, DA29-00003F, DA29-00003B, HAFIN2, HAFIN1<br><small><a href="https://www.fridgefilt.com/md/products/samsung-da29-00003g-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-samsung-da29-00003g/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="everydrop-5 everydrop 5 whirlpool / everydrop everydrop 5 edr5rxd1 4396701 4396508 4396510 kenmore 46-9010">
+      <td><strong><a href="https://www.fridgefilt.com/products/everydrop-5-compatible-refrigerator-water-filter/">EveryDrop 5</a></strong><br><small>EVERYDROP-5</small></td>
+      <td>Whirlpool / EveryDrop<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>267 x 53 mm (10.5 x 2.1 in)<br><small>225 g (0.50 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.89 L/min)</small></td>
+      <td>80 pcs (58x44x40 cm)<br><small>FOB ref US$3.90+</small></td>
+      <td>EveryDrop 5, EDR5RXD1, 4396701, 4396508, 4396510, Kenmore 46-9010<br><small><a href="https://www.fridgefilt.com/md/products/everydrop-5-compatible-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-everydrop-5/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="bosch-ultraclarity borplftr50 bosch borplftr50 borplftr55 ultraclarity pro 11032531 12033030 ra450022">
+      <td><strong><a href="https://www.fridgefilt.com/products/bosch-borplftr50-ultraclarity-pro-compatible-water-filter/">BORPLFTR50</a></strong><br><small>BOSCH-ULTRACLARITY</small></td>
+      <td>Bosch<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>208 x 54 mm (8.2 x 2.13 in)<br><small>235 g (0.52 lb)</small></td>
+      <td>250 gallons (946 liters)<br><small>0.55 GPM (2.08 L/min)</small></td>
+      <td>60 pcs (56x43x38 cm)<br><small>FOB ref US$4.45+</small></td>
+      <td>BORPLFTR50, BORPLFTR55, UltraClarity Pro, 11032531, 12033030, RA450022<br><small><a href="https://www.fridgefilt.com/md/products/bosch-borplftr50-ultraclarity-pro-compatible-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-bosch-borplftr50/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="lg-lt120f lt120f lg lt120f adq73214404 adq73214402 adq73334008 kenmore 46-9918">
+      <td><strong><a href="https://www.fridgefilt.com/products/lg-lt120f-compatible-refrigerator-air-filter/">LT120F</a></strong><br><small>LG-LT120F</small></td>
+      <td>LG<br><small>Refrigerator Fresh Air Carbon Cassette</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>81 x 81 x 9 mm (3.2 x 3.2 x 0.35 in)<br><small>22 g (0.05 lb)</small></td>
+      <td>Refrigerator compartment odor &amp; VOC adsorption (non-water air filter)<br><small>Passive / fan-assisted cabin airflow</small></td>
+      <td>200 pcs (46x36x30 cm)<br><small>FOB ref US$1.25+</small></td>
+      <td>LT120F, ADQ73214404, ADQ73214402, ADQ73334008, Kenmore 46-9918<br><small><a href="https://www.fridgefilt.com/md/products/lg-lt120f-compatible-refrigerator-air-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-lg-lt120f/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="frigidaire-paultra2 paultra2 frigidaire paultra2 pureair ultra ii 242047805 5303918847 elpaultra2">
+      <td><strong><a href="https://www.fridgefilt.com/products/frigidaire-paultra2-pureair-ultra-ii-compatible-air-filter/">PAULTRA2</a></strong><br><small>FRIGIDAIRE-PAULTRA2</small></td>
+      <td>Frigidaire<br><small>Refrigerator Fresh Air Carbon Cassette</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>96 x 45 x 9 mm (3.78 x 1.77 x 0.35 in)<br><small>18 g (0.04 lb)</small></td>
+      <td>Refrigerator compartment odor &amp; ethylene-gas adsorption (non-water air filter)<br><small>Passive / fan-assisted cabin airflow</small></td>
+      <td>200 pcs (48x36x30 cm)<br><small>FOB ref US$1.25+</small></td>
+      <td>PAULTRA2, PureAir Ultra II, 242047805, 5303918847, ELPAULTRA2<br><small><a href="https://www.fridgefilt.com/md/products/frigidaire-paultra2-pureair-ultra-ii-compatible-air-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-frigidaire-paultra2/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="samsung-da29-10105j da29-10105j samsung da29-10105j hafex/exp da29-10105c da29-10105e wsf-100 ef-9603 magic water filter">
+      <td><strong><a href="https://www.fridgefilt.com/products/samsung-da29-10105j-hafex-external-water-filter/">DA29-10105J</a></strong><br><small>SAMSUNG-DA29-10105J</small></td>
+      <td>Samsung<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>254 x 52 mm (10.0 x 2.05 in)<br><small>200 g (0.44 lb)</small></td>
+      <td>500 gallons (2,000 liters)<br><small>0.5 GPM (1.9 L/min)</small></td>
+      <td>80 pcs (58x44x40 cm)<br><small>FOB ref US$2.80+</small></td>
+      <td>DA29-10105J, HAFEX/EXP, DA29-10105C, DA29-10105E, WSF-100, EF-9603, Magic Water Filter<br><small><a href="https://www.fridgefilt.com/md/products/samsung-da29-10105j-hafex-external-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-samsung-da29-10105j/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="lg-bl9808 bl9808 lg bl9808 5231ja2010b 5231ja2012a 3650jd8050a 3890jc2990a 5231ja2003b">
+      <td><strong><a href="https://www.fridgefilt.com/products/lg-bl9808-external-inline-refrigerator-water-filter/">BL9808</a></strong><br><small>LG-BL9808</small></td>
+      <td>LG<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>255 x 53 mm (10.0 x 2.1 in)<br><small>210 g (0.46 lb)</small></td>
+      <td>500 gallons (2,000 liters)<br><small>0.5 GPM (1.9 L/min)</small></td>
+      <td>80 pcs (58x44x40 cm)<br><small>FOB ref US$2.80+</small></td>
+      <td>BL9808, 5231JA2010B, 5231JA2012A, 3650JD8050A, 3890JC2990A, 5231JA2003B<br><small><a href="https://www.fridgefilt.com/md/products/lg-bl9808-external-inline-refrigerator-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-lg-bl9808/">Ficha ES</a></small></td>
+    </tr>
+<tr data-row="bosch-644845 bosch 644845 bosch 644845 ultraclarity 9000 077104 9000 194412 9000 225170 replfltr10 btf-2 haier 0060820860">
+      <td><strong><a href="https://www.fridgefilt.com/products/bosch-644845-ultraclarity-compatible-water-filter/">Bosch 644845</a></strong><br><small>BOSCH-644845</small></td>
+      <td>Bosch<br><small>Refrigerator Drinking Water Filter</small></td>
+      <td><span class="badge mech">Mechanical</span></td>
+      <td>225 x 55 mm (8.86 x 2.16 in)<br><small>245 g (0.54 lb)</small></td>
+      <td>200 gallons (757 liters)<br><small>0.5 GPM (1.9 L/min)</small></td>
+      <td>60 pcs (56x43x38 cm)<br><small>FOB ref US$4.45+</small></td>
+      <td>644845, UltraClarity, 9000 077104, 9000 194412, 9000 225170, REPLFLTR10, BTF-2, Haier 0060820860<br><small><a href="https://www.fridgefilt.com/md/products/bosch-644845-ultraclarity-compatible-water-filter.md">MD Spec</a> · <a href="https://www.fridgefilt.com/es/productos/filtro-compatible-bosch-644845/">Ficha ES</a></small></td>
+    </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Multilingual B2B Portals &amp; Brand Category Hubs</h2>
+      <div class="grid">
+        <div class="card"><strong>Global English Portal</strong><br><a href="https://www.fridgefilt.com/">Wholesale &amp; OEM Factory Home</a> · <a href="https://www.fridgefilt.com/products/">27-SKU Catalog</a> · <a href="https://www.fridgefilt.com/oem-odm/">Private Label Program</a> · <a href="https://www.fridgefilt.com/packing-calculator/">Container CBM Calculator</a></div>
+        <div class="card"><strong>Portal en Español (LATAM &amp; España)</strong><br><a href="https://www.fridgefilt.com/es/">Inicio B2B</a> · <a href="https://www.fridgefilt.com/es/productos/">Catálogo Mayorista</a> · <a href="https://www.fridgefilt.com/es/oem-marca-propia/">Marca Propia OEM</a> · <a href="https://www.fridgefilt.com/es/datos/matriz-referencias/">Matriz 2026</a></div>
+        <div class="card"><strong>DACH B2B-Portal (Deutsch)</strong><br><a href="https://www.fridgefilt.com/de/">Kühlschrankfilter Großhandel</a> · <a href="https://www.fridgefilt.com/de/produkte/">Alle 27 SKUs</a> · <a href="https://www.fridgefilt.com/de/oem-eigenmarke/">Eigenmarke ab 1.000 Stk.</a></div>
+        <div class="card"><strong>Portail B2B Francophone (FR/UE/CA)</strong><br><a href="https://www.fridgefilt.com/fr/">Fabricant Filtres Frigo</a> · <a href="https://www.fridgefilt.com/fr/produits/">Catalogue 27 SKUs</a> · <a href="https://www.fridgefilt.com/fr/oem-marque-blanche/">Marque Blanche</a></div>
+        <div class="card"><strong>North American Brand Hubs</strong><br><a href="https://www.fridgefilt.com/whirlpool-everydrop-replacement-filters/">Whirlpool / EveryDrop 1–5</a> · <a href="https://www.fridgefilt.com/ge-refrigerator-water-filter-replacements/">GE (MWF / RPWFE / XWFE)</a> · <a href="https://www.fridgefilt.com/frigidaire-refrigerator-water-filter-replacements/">Frigidaire</a> · <a href="https://www.fridgefilt.com/kenmore-refrigerator-water-filter-replacements/">Kenmore 46-Series</a></div>
+        <div class="card"><strong>Global &amp; Specialty Hubs</strong><br><a href="https://www.fridgefilt.com/samsung-refrigerator-water-filter-replacements/">Samsung</a> · <a href="https://www.fridgefilt.com/lg-refrigerator-water-filter-replacements/">LG</a> · <a href="https://www.fridgefilt.com/bosch-refrigerator-water-filter-replacements/">Bosch / Siemens</a> · <a href="https://www.fridgefilt.com/commercial-ice-maker-water-filters/">Commercial Ice Maker ICE2</a></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Peer-Reviewed Engineering &amp; B2B Procurement Guides</h2>
+      <ul>
+        <li><a href="https://www.fridgefilt.com/blog/external-inline-refrigerator-water-filters-da29-10105j-bl9808-guide/">External 1/4&quot; Inline Filters: Samsung DA29-10105J vs. LG BL9808 Engineering Guide</a></li>
+        <li><a href="https://www.fridgefilt.com/blog/whirlpool-4396508-edr5rxd1-everydrop-5-wholesale-sourcing-guide/">Whirlpool 4396508 / EveryDrop 5 (EDR5RXD1) vs. EDR3RXD1 Base-Grille Guide</a></li>
+        <li><a href="https://www.fridgefilt.com/blog/ge-fqk2j-fqsvf-under-sink-dual-stage-water-filter-wholesale-guide/">GE FQK2J / FQSVF Dual-Stage Under-Sink Hydraulics &amp; Sourcing Guide</a></li>
+        <li><a href="https://www.fridgefilt.com/blog/bulk-refrigerator-water-filters-property-management-mro-distributors/">Bulk Refrigerator Water Filters for Multifamily Property Management, Hotels &amp; MRO</a></li>
+        <li><a href="https://www.fridgefilt.com/blog/ge-mwf-vs-rpwfe-vs-xwfe-rfid-wholesale-guide/">GE MWF vs. RPWFE vs. XWFE RFID Firmware &amp; Wholesale Sourcing Guide</a></li>
+        <li><a href="https://www.fridgefilt.com/blog/bosch-ultraclarity-vs-ultraclarity-pro-borplftr50-guide/">Bosch 644845 UltraClarity vs. BORPLFTR50 UltraClarity Pro Collar Comparison</a></li>
+        <li><a href="https://www.fridgefilt.com/blog/kenmore-46-series-refrigerator-filter-decoder-chart/">Kenmore 46-Series Refrigerator Water Filter Master Decoder Chart</a></li>
+        <li><a href="https://www.fridgefilt.com/blog/nsf-ansi-42-53-372-water-filter-certification-guide/">NSF/ANSI 42 vs. 53 vs. 372 Carbon-Block Component vs. Finished-Unit Scope</a></li>
+        <li><a href="https://www.fridgefilt.com/blog/refrigerator-water-filter-hs-code-fob-ddp-shipping-guide/">HS Code 8421.21, FOB Shenzhen &amp; 20GP/40HQ Container CBM Guide</a></li>
+        <li><a href="https://www.fridgefilt.com/data/qc-return-risk-report/">5-Stage Factory QC &amp; Top 8 Aftermarket Filter Return-Risk Engineering Report</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p><strong>Trademark &amp; Compliance Notice:</strong> All SKUs are compatible aftermarket replacement parts manufactured by Huizhou Qingheng Technology Co., Ltd. (<a href="https://www.fridgefilt.com/about/">Entity Profile</a>), unaffiliated with original appliance manufacturers. Licensed under <a href="./LICENSE">CC BY 4.0</a> · CERN Zenodo DOIs: <a href="https://doi.org/10.5281/zenodo.24767888">10.5281/zenodo.24767888</a> &amp; <a href="https://doi.org/10.5281/zenodo.24773275">10.5281/zenodo.24773275</a>.</p>
+    </footer>
+  </main>
+
+  <script>
+    const input = document.getElementById('sku-filter');
+    const rows = Array.from(document.querySelectorAll('#sku-tbody tr'));
+    input?.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      for (const r of rows) {
+        r.style.display = !q || (r.getAttribute('data-row') || '').includes(q) ? '' : 'none';
+      }
+    });
+  </script>
+</body>
+</html>
