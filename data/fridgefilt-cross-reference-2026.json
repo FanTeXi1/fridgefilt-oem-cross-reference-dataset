@@ -9,7 +9,7 @@
     "phone": "+86 13719680654"
   },
   "disclaimer": "Compatibility references are provided strictly for B2B aftermarket identification. FridgeFilt supplies compatible replacement filters manufactured by Huizhou Qingheng Technology Co., Ltd. and is not affiliated with original appliance brands.",
-  "totalSkus": 27,
+  "totalSkus": 26,
   "skus": [
     {
       "skuId": "EPT",
@@ -120,7 +120,10 @@
       "unitsPerCarton": 80,
       "cartonDimensionsCm": "60x46x41",
       "compatibleAliases": [
-        "ULTRAWF"
+        "ULTRAWF",
+        "PureSource Ultra",
+        "242017800",
+        "46-9999"
       ],
       "linkedModelPageCount": 19,
       "catalogUrlEN": "https://www.fridgefilt.com/products/ultrawf-compatible-refrigerator-water-filter/",
@@ -148,7 +151,10 @@
       "unitsPerCarton": 80,
       "cartonDimensionsCm": "60x46x40",
       "compatibleAliases": [
-        "WF3CB"
+        "WF3CB",
+        "PureSource 3",
+        "242069601",
+        "SCWF3CTO"
       ],
       "linkedModelPageCount": 18,
       "catalogUrlEN": "https://www.fridgefilt.com/products/wf3cb-compatible-refrigerator-water-filter/",
@@ -176,7 +182,9 @@
       "unitsPerCarton": 80,
       "cartonDimensionsCm": "59x44x40",
       "compatibleAliases": [
-        "DA97-17376B"
+        "DA97-17376B",
+        "HAF-QIN",
+        "DA97-08006C"
       ],
       "linkedModelPageCount": 28,
       "catalogUrlEN": "https://www.fridgefilt.com/products/da97-17376b-compatible-refrigerator-water-filter/",
@@ -204,40 +212,16 @@
       "unitsPerCarton": 80,
       "cartonDimensionsCm": "60x46x41",
       "compatibleAliases": [
-        "DA29-20B"
+        "DA29-20B",
+        "DA29-00020B",
+        "HAF-CIN",
+        "DA29-00020A",
+        "46-9101"
       ],
       "linkedModelPageCount": 24,
       "catalogUrlEN": "https://www.fridgefilt.com/products/da29-20b-compatible-refrigerator-water-filter/",
       "catalogUrlES": "https://www.fridgefilt.com/es/productos/filtro-compatible-da29-20b/",
       "markdownUrl": "https://www.fridgefilt.com/md/products/da29-20b-compatible-refrigerator-water-filter.md"
-    },
-    {
-      "skuId": "WHIRLPOOL-FILTER-1",
-      "model": "Filter 1",
-      "brandGroup": "Whirlpool / EveryDrop",
-      "applicationType": "Refrigerator Drinking Water Filter",
-      "requiresRfid": false,
-      "dimensions": "185 x 51 mm (7.28 x 2.0 in)",
-      "weight": "185 g (0.41 lb)",
-      "capacity": "200 gallons (757 liters)",
-      "flowRate": "0.5 GPM (1.89 L/min)",
-      "operatingPressure": "30 - 120 PSI (207 - 827 kPa)",
-      "serviceLife": "6 months",
-      "filterMaterial": "0.5 micron coconut shell activated carbon block",
-      "housingMaterial": "Food-grade virgin polypropylene (BPA-free)",
-      "moqWholesale": 180,
-      "moqOem": 1000,
-      "baseCnyPriceFrom": 21,
-      "usdFobFrom": 2.95,
-      "unitsPerCarton": 80,
-      "cartonDimensionsCm": "56x44x39",
-      "compatibleAliases": [
-        "Filter 1"
-      ],
-      "linkedModelPageCount": 8,
-      "catalogUrlEN": "https://www.fridgefilt.com/products/filter-1-compatible-refrigerator-water-filter/",
-      "catalogUrlES": "https://www.fridgefilt.com/es/productos/filtro-compatible-filter-1/",
-      "markdownUrl": "https://www.fridgefilt.com/md/products/filter-1-compatible-refrigerator-water-filter.md"
     },
     {
       "skuId": "EVERYDROP-1",
@@ -260,9 +244,18 @@
       "unitsPerCarton": 80,
       "cartonDimensionsCm": "56x44x39",
       "compatibleAliases": [
-        "EveryDrop 1"
+        "EveryDrop 1",
+        "EDR1RXD1",
+        "Filter 1",
+        "Whirlpool Filter 1",
+        "W10295370A",
+        "W10295370",
+        "WHR1RXD1",
+        "KAD1RXD1",
+        "Kenmore 46-9081",
+        "46-9930"
       ],
-      "linkedModelPageCount": 22,
+      "linkedModelPageCount": 30,
       "catalogUrlEN": "https://www.fridgefilt.com/products/everydrop-1-compatible-refrigerator-water-filter/",
       "catalogUrlES": "https://www.fridgefilt.com/es/productos/filtro-compatible-everydrop-1/",
       "markdownUrl": "https://www.fridgefilt.com/md/products/everydrop-1-compatible-refrigerator-water-filter.md"
@@ -288,7 +281,10 @@
       "unitsPerCarton": 80,
       "cartonDimensionsCm": "57x43x39",
       "compatibleAliases": [
-        "EveryDrop 2"
+        "EveryDrop 2",
+        "EDR2RXD1",
+        "W10413645A",
+        "46-9082"
       ],
       "linkedModelPageCount": 21,
       "catalogUrlEN": "https://www.fridgefilt.com/products/everydrop-2-compatible-refrigerator-water-filter/",
@@ -316,7 +312,10 @@
       "unitsPerCarton": 80,
       "cartonDimensionsCm": "57x43x40",
       "compatibleAliases": [
-        "EveryDrop 4"
+        "EveryDrop 4",
+        "EDR4RXD1",
+        "UKF8001",
+        "46-9006"
       ],
       "linkedModelPageCount": 22,
       "catalogUrlEN": "https://www.fridgefilt.com/products/everydrop-4-compatible-refrigerator-water-filter/",
@@ -373,8 +372,8 @@
       "housingMaterial": "Food-grade virgin polypropylene (BPA-free)",
       "moqWholesale": 180,
       "moqOem": 1000,
-      "baseCnyPriceFrom": 28,
-      "usdFobFrom": 3.9,
+      "baseCnyPriceFrom": 31,
+      "usdFobFrom": 4.3,
       "unitsPerCarton": 80,
       "cartonDimensionsCm": "55x42x37",
       "compatibleAliases": [
@@ -402,8 +401,8 @@
       "housingMaterial": "Food-grade virgin polypropylene (BPA-free)",
       "moqWholesale": 180,
       "moqOem": 1000,
-      "baseCnyPriceFrom": 28,
-      "usdFobFrom": 3.9,
+      "baseCnyPriceFrom": 31,
+      "usdFobFrom": 4.3,
       "unitsPerCarton": 80,
       "cartonDimensionsCm": "55x42x37",
       "compatibleAliases": [

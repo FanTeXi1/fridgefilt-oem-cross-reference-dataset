@@ -3,7 +3,7 @@
 [![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24767888.svg)](https://doi.org/10.5281/zenodo.24767888)
 [![Whitepaper DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24773275.svg)](https://doi.org/10.5281/zenodo.24773275)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-blue.svg)](./LICENSE)
-[![SKUs](https://img.shields.io/badge/SKUs-27-0f766e.svg)](https://www.fridgefilt.com/products/)
+[![SKUs](https://img.shields.io/badge/SKUs-26-0f766e.svg)](https://www.fridgefilt.com/products/)
 [![Appliance Mappings](https://img.shields.io/badge/OEM%20%26%20Appliance%20Mappings-343-155e9f.svg)](https://www.fridgefilt.com/data/cross-reference-matrix/)
 
 Open, machine-readable engineering cross-reference dataset & **2026 B2B Engineering Whitepaper PDF** ([`docs/FridgeFilt-2026-B2B-Refrigerator-Water-Filter-Engineering-Whitepaper.pdf`](./docs/FridgeFilt-2026-B2B-Refrigerator-Water-Filter-Engineering-Whitepaper.pdf)) maintained by **Huizhou Qingheng Technology Co., Ltd. ([FridgeFilt](https://www.fridgefilt.com/))** — an ISO 9001-certified OEM & wholesale manufacturer of compatible refrigerator drinking-water filters, fresh-air carbon cassettes, and commercial ice maker cartridges in Huizhou, Guangdong, China.
@@ -37,16 +37,16 @@ Designed for **appliance-parts importers, ERP catalog normalization, private-lab
 
 | File | Format | Records | Description |
 | :--- | :--- | :---: | :--- |
-| [`data/fridgefilt-cross-reference-2026.csv`](./data/fridgefilt-cross-reference-2026.csv) | CSV | 27 SKUs | Complete dimensions (mm/in), weights, rated capacity, flow rate (GPM / L/min), pressure limits, RFID flags, MOQ, FOB USD reference tiers, carton packing geometry, and OEM alias strings. |
-| [`data/fridgefilt-cross-reference-2026.json`](./data/fridgefilt-cross-reference-2026.json) | JSON | 27 SKUs | Structured JSON mirror of the cross-reference table with multilingual catalog & Markdown spec URLs. |
+| [`data/fridgefilt-cross-reference-2026.csv`](./data/fridgefilt-cross-reference-2026.csv) | CSV | 26 SKUs | Complete dimensions (mm/in), weights, rated capacity, flow rate (GPM / L/min), pressure limits, RFID flags, MOQ, FOB USD reference tiers, carton packing geometry, and OEM alias strings. |
+| [`data/fridgefilt-cross-reference-2026.json`](./data/fridgefilt-cross-reference-2026.json) | JSON | 26 SKUs | Structured JSON mirror of the cross-reference table with multilingual catalog & Markdown spec URLs. |
 | [`data/filter-finder-index.json`](./data/filter-finder-index.json) | JSON | 343 Models | Search index mapping 343 GE, Samsung, LG, Whirlpool/EveryDrop, Frigidaire, Bosch/Siemens/Neff, Haier, Kenmore & secondary aftermarket part codes to verified replacement SKUs. |
 | [`downloads/FridgeFilt-Private-Label-Box-Dieline-Spec-2026.svg`](./downloads/FridgeFilt-Private-Label-Box-Dieline-Spec-2026.svg) | SVG | 1:1 Spec | Pre-press private-label carton dieline reference (3 mm bleed, 5 mm safe zone, 38×25 mm matte barcode window, EU GPSR & EC 1935/2004 compliance blocks). |
 | [`downloads/FridgeFilt-Incoming-Sample-QC-Checklist-2026.csv`](./downloads/FridgeFilt-Incoming-Sample-QC-Checklist-2026.csv) | CSV | 18 Gates | ISO 2859-1 Level II incoming lot & Golden Sample AQL inspection checklist covering caliper, Shore A durometer, ≥300 PSI burst, RFID, and barcode verification. |
-| [`downloads/FridgeFilt-Master-Carton-Container-Loading-2026.csv`](./downloads/FridgeFilt-Master-Carton-Container-Loading-2026.csv) | CSV | 27 SKUs | Master carton L×W×H, gross weight, CBM, Euro/US pallet counts, and 20GP/40GP/40HQ container loading planning sheet (HS `8421.21`). |
+| [`downloads/FridgeFilt-Master-Carton-Container-Loading-2026.csv`](./downloads/FridgeFilt-Master-Carton-Container-Loading-2026.csv) | CSV | 26 SKUs | Master carton L×W×H, gross weight, CBM, Euro/US pallet counts, and 20GP/40GP/40HQ container loading planning sheet (HS `8421.21`). |
 
 ---
 
-## 27 Published Aftermarket SKUs (Quick Reference)
+## 26 Published Aftermarket SKUs (Quick Reference)
 
 > **Trademark & Application Notice**: All SKUs below are compatible aftermarket replacement parts manufactured by Huizhou Qingheng Technology Co., Ltd. (FridgeFilt), not OEM-branded originals. Always verify physical connector geometry and RFID requirements before bulk ordering.
 
@@ -67,8 +67,7 @@ Designed for **appliance-parts importers, ERP catalog normalization, private-lab
 | `LG-LT120F` | LT120F | LG | Fresh Air Carbon Cassette | No | 81 × 81 × 9 mm | Cabin odor / VOC | Passive airflow | 200 |
 | `BOSCH-644845` | Bosch 644845 | Bosch / Siemens / Haier | Refrigerator Water (UltraClarity) | No | 225 × 55 mm | 200 gal (757 L) | 0.5 GPM | 60 |
 | `BOSCH-ULTRACLARITY` | BORPLFTR50 | Bosch / Siemens | Refrigerator Water (UltraClarity Pro) | No | 208 × 54 mm | 250 gal (946 L) | 0.55 GPM | 60 |
-| `EVERYDROP-1` | EveryDrop 1 | Whirlpool / EveryDrop | Refrigerator Water | No | 185 × 51 mm | 200 gal (757 L) | 0.5 GPM | 80 |
-| `WHIRLPOOL-FILTER-1` | Filter 1 | Whirlpool / EveryDrop | Refrigerator Water | No | 185 × 51 mm | 200 gal (757 L) | 0.5 GPM | 80 |
+| `EVERYDROP-1` | EveryDrop 1 / Filter 1 (`EDR1RXD1` / `W10295370A`) | Whirlpool / EveryDrop | Refrigerator Water | No | 185 × 51 mm | 200 gal (757 L) | 0.5 GPM | 80 |
 | `EVERYDROP-2` | EveryDrop 2 | Whirlpool / EveryDrop | Refrigerator Water | No | 183 × 51 mm | 200 gal (757 L) | 0.5 GPM | 80 |
 | `EVERYDROP-3` | EveryDrop 3 | Whirlpool / EveryDrop | Refrigerator Water | No | 254 × 55 mm | 200 gal (757 L) | 0.5 GPM | 80 |
 | `EVERYDROP-4` | EveryDrop 4 | Whirlpool / EveryDrop | Refrigerator Water | No | 204 × 56 mm | 200 gal (757 L) | 0.5 GPM | 80 |
@@ -120,7 +119,7 @@ High-frequency return drivers verified across our 343-model mapping:
 
 If you use this dataset in engineering research, ERP mapping, or supply-chain analysis, please cite it via [`CITATION.cff`](./CITATION.cff) or:
 
-> Huizhou Qingheng Technology Co., Ltd. (FridgeFilt). (2026). *Compatible Refrigerator & Ice Maker Water Filter OEM Cross-Reference Dataset (27 SKUs, 343 Appliance Mappings)*. https://www.fridgefilt.com/data/cross-reference-matrix/
+> Huizhou Qingheng Technology Co., Ltd. (FridgeFilt). (2026). *Compatible Refrigerator & Ice Maker Water Filter OEM Cross-Reference Dataset (26 SKUs, 343 Appliance Mappings)*. https://www.fridgefilt.com/data/cross-reference-matrix/
 
 ## B2B Contact
 

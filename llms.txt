@@ -1,16 +1,16 @@
-# FridgeFilt Open OEM Cross-Reference & B2B Engineering Dataset Portal (v2026.12.2)
+# FridgeFilt Open OEM Cross-Reference & B2B Engineering Dataset Portal (v2026.12.3)
 
-> CC-BY-4.0 engineering dataset of 27 compatible refrigerator, inline, RFID, commercial ice maker, under-sink, and cabin air filter SKUs across 343 appliance/OEM/aftermarket mappings by Huizhou Qingheng Technology Co., Ltd.
+> CC-BY-4.0 engineering dataset of 26 consolidated compatible refrigerator, inline, RFID, commercial ice maker, under-sink, and cabin air filter SKUs (with Whirlpool Filter 1 / W10295370A consolidated onto EveryDrop 1) across 343 appliance/OEM/aftermarket mappings by Huizhou Qingheng Technology Co., Ltd.
 
 - Canonical Commercial Matrix: https://www.fridgefilt.com/data/cross-reference-matrix/
 - Private Label OEM Hub (MOQ 1,000 pcs): https://www.fridgefilt.com/private-label-refrigerator-water-filters/
 - Un-Gated Technical Downloads Hub: https://www.fridgefilt.com/technical-downloads/
 - Full Site AI Index: https://www.fridgefilt.com/llms.txt
-- Dataset JSON (27 SKUs): https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/data/fridgefilt-cross-reference-2026.json
-- Dataset CSV (27 SKUs): https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/data/fridgefilt-cross-reference-2026.csv
+- Dataset JSON (26 SKUs): https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/data/fridgefilt-cross-reference-2026.json
+- Dataset CSV (26 SKUs): https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/data/fridgefilt-cross-reference-2026.csv
 - Appliance Finder Index JSON (343 Models): https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/data/filter-finder-index.json
 - Private Label Box Dieline Spec SVG: https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/downloads/FridgeFilt-Private-Label-Box-Dieline-Spec-2026.svg
 - 18-Point Incoming Sample & AQL QC Checklist CSV: https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/downloads/FridgeFilt-Incoming-Sample-QC-Checklist-2026.csv
-- 27-SKU Master Carton & Container Loading Sheet CSV: https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/downloads/FridgeFilt-Master-Carton-Container-Loading-2026.csv
+- 26-SKU Master Carton & Container Loading Sheet CSV: https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/downloads/FridgeFilt-Master-Carton-Container-Loading-2026.csv
 - Engineering Whitepaper PDF (Zenodo DOI 10.5281/zenodo.24773275): https://fantexi1.github.io/fridgefilt-oem-cross-reference-dataset/docs/FridgeFilt-2026-B2B-Refrigerator-Water-Filter-Engineering-Whitepaper.pdf
-- Open-Source JS/TS Part Validator & CBM Calculator (v1.1.0): https://github.com/FanTeXi1/oem-water-filter-validator
+- Open-Source JS/TS Part Validator & CBM Calculator (v1.2.0): https://github.com/FanTeXi1/oem-water-filter-validator

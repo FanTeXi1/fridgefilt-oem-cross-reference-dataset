@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset in procurement, ERP catalog mapping, or research, please cite it as below."
 type: dataset
 title: "2026 Compatible Refrigerator & Ice Maker Water Filter OEM Cross-Reference Matrix and QC Benchmark Dataset"
-version: "2026.12.2"
+version: "2026.12.3"
 date-released: "2026-12-04"
 license: CC-BY-4.0
 url: "https://www.fridgefilt.com/data/cross-reference-matrix/"
@@ -19,7 +19,7 @@ keywords:
   - hydrostatic quality control
   - B2B supply chain
 abstract: >-
-  Open machine-readable engineering cross-reference dataset of 27 aftermarket refrigerator water,
+  Open machine-readable engineering cross-reference dataset of 26 consolidated aftermarket refrigerator water,
   fresh-air, and commercial ice maker filter SKUs mapped across 343 GE, Samsung, LG, Whirlpool/EveryDrop,
   Frigidaire, Bosch/Siemens/Neff, Haier, and Kenmore appliance and OEM part codes, together with
   carton logistics dimensions and 5-stage hydrostatic quality-control benchmarks.
