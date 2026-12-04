@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 920" width="1400" height="920" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#f1f5f9" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Blueprint Canvas -->
+  <rect width="1400" height="920" fill="#ffffff"/>
+  <rect x="20" y="20" width="1360" height="880" fill="url(#grid)" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Title Header Block -->
+  <rect x="20" y="20" width="1360" height="76" fill="#0f172a"/>
+  <text x="48" y="54" fill="#ffffff" font-size="22" font-weight="700">FRIDGEFILT · PRIVATE LABEL RETAIL FOLDING CARTON DIELINE SPECIFICATION (2026)</text>
+  <text x="48" y="78" fill="#94a3b8" font-size="13">Huizhou Qingheng Technology Co., Ltd. · 350gsm C1S Ivory Board · CMYK + Spot Pantone · Matte/Gloss Lamination · MOQ 1,000 Pcs/SKU</text>
+  <text x="1352" y="56" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="end">DOC ID: FF-PKG-SPEC-2026-R2</text>
+  <text x="1352" y="77" fill="#cbd5e1" font-size="12" text-anchor="end">www.fridgefilt.com/technical-downloads/</text>
+
+  <!-- Legend Strip -->
+  <rect x="44" y="114" width="900" height="40" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <line x1="64" y1="134" x2="104" y2="134" stroke="#e11d48" stroke-width="2.5"/>
+  <text x="112" y="138" fill="#0f172a" font-size="12" font-weight="600">Cut Line (0.25 pt Spot Die)</text>
+
+  <line x1="286" y1="134" x2="326" y2="134" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="334" y="138" fill="#0f172a" font-size="12" font-weight="600">Crease / Fold Line</text>
+
+  <line x1="472" y1="134" x2="512" y2="134" stroke="#16a34a" stroke-width="2" stroke-dasharray="2,3"/>
+  <text x="520" y="138" fill="#0f172a" font-size="12" font-weight="600">3.0 mm Outer Bleed</text>
+
+  <line x1="664" y1="134" x2="704" y2="134" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="712" y="138" fill="#0f172a" font-size="12" font-weight="600">5.0 mm Inner Safe Zone (Keep Copy Inside)</text>
+
+  <!-- Outer 3mm Bleed Boundary around Main Body -->
+  <rect x="72" y="302" width="826" height="396" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+  <!-- Glue Flap (Left) -->
+  <polygon points="84,326 134,310 134,690 84,674" fill="#f8fafc" stroke="#e11d48" stroke-width="2"/>
+  <text x="109" y="500" fill="#475569" font-size="11" font-weight="600" text-anchor="middle" transform="rotate(-90 109 500)">GLUE FLAP (18 mm · NO VARNISH)</text>
+
+  <!-- Top Dust Flaps & Top Tuck Flap -->
+  <!-- Dust Flap 1 (Left Side Panel Top) -->
+  <polygon points="134,310 150,232 294,232 310,310" fill="#f8fafc" stroke="#e11d48" stroke-width="2"/>
+  <text x="222" y="276" fill="#475569" font-size="11" text-anchor="middle">TOP DUST FLAP</text>
+
+  <!-- Top Tuck Closure + Friction Tuck Slit (Above Front Panel) -->
+  <path d="M 310,310 L 310,206 L 328,174 L 478,174 L 496,206 L 496,310" fill="#f0f9ff" stroke="#e11d48" stroke-width="2"/>
+  <line x1="310" y1="206" x2="496" y2="206" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="403" y="195" fill="#0369a1" font-size="10" font-weight="700" text-anchor="middle">TUCK LOCK TONGUE (22 mm)</text>
+  <rect x="322" y="218" width="162" height="80" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="403" y="238" fill="#0f172a" font-size="11" font-weight="700" text-anchor="middle">STARTUP FLUSH CALLOUT</text>
+  <text x="403" y="255" fill="#334155" font-size="10" text-anchor="middle">Flush 3–4 Gal (10–15 L) / 5 Min</text>
+  <text x="403" y="270" fill="#334155" font-size="10" text-anchor="middle">before use to clear trapped air</text>
+  <text x="403" y="285" fill="#155e9f" font-size="9.5" font-weight="600" text-anchor="middle">Cuts cloudy-water returns &gt;60%</text>
+
+  <!-- Dust Flap 2 (Right Side Panel Top) -->
+  <polygon points="496,310 512,232 656,232 672,310" fill="#f8fafc" stroke="#e11d48" stroke-width="2"/>
+  <text x="584" y="276" fill="#475569" font-size="11" text-anchor="middle">TOP DUST FLAP</text>
+
+  <!-- Four Main Vertical Panels -->
+  <!-- Panel 1: Left Side Panel (Compatibility & Cross-Ref) -->
+  <rect x="134" y="310" width="176" height="380" fill="#ffffff" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4"/>
+  <rect x="144" y="320" width="156" height="360" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="222" y="346" fill="#155e9f" font-size="12" font-weight="700" text-anchor="middle">LEFT PANEL</text>
+  <text x="222" y="364" fill="#0f172a" font-size="11" font-weight="600" text-anchor="middle">Compatibility Matrix</text>
+  <text x="222" y="392" fill="#475569" font-size="10" text-anchor="middle">• Compatible Part Codes</text>
+  <text x="222" y="410" fill="#475569" font-size="10" text-anchor="middle">• 1:1 Connector Silhouette</text>
+  <text x="222" y="428" fill="#475569" font-size="10" text-anchor="middle">• Non-Affiliation Notice:</text>
+  <text x="222" y="446" fill="#64748b" font-size="9.5" text-anchor="middle">"Compatible replacement;</text>
+  <text x="222" y="460" fill="#64748b" font-size="9.5" text-anchor="middle">not affiliated with OEM"</text>
+  <rect x="158" y="486" width="128" height="72" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="222" y="512" fill="#0f172a" font-size="10" font-weight="700" text-anchor="middle">1:1 KEYWAY DIAGRAM</text>
+  <text x="222" y="530" fill="#475569" font-size="9.5" text-anchor="middle">Prevents wrong-SKU</text>
+  <text x="222" y="544" fill="#475569" font-size="9.5" text-anchor="middle">customer unboxing</text>
+
+  <!-- Panel 2: Front Hero Panel -->
+  <rect x="310" y="310" width="186" height="380" fill="#ffffff" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4"/>
+  <rect x="320" y="320" width="166" height="360" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="403" y="346" fill="#155e9f" font-size="12" font-weight="700" text-anchor="middle">FRONT DISPLAY PANEL</text>
+  <rect x="336" y="362" width="134" height="38" rx="4" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="403" y="385" fill="#1e3a8a" font-size="11" font-weight="700" text-anchor="middle">YOUR BRAND LOGO</text>
+  <text x="403" y="424" fill="#0f172a" font-size="11" font-weight="700" text-anchor="middle">MODEL BADGE ZONE</text>
+  <text x="403" y="442" fill="#475569" font-size="10" text-anchor="middle">(e.g., Fits LT1000P / RPWFE)</text>
+  <rect x="348" y="460" width="110" height="128" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="403" y="520" fill="#334155" font-size="10" font-weight="600" text-anchor="middle">3D CARTRIDGE</text>
+  <text x="403" y="536" fill="#334155" font-size="10" font-weight="600" text-anchor="middle">RENDER ZONE</text>
+  <rect x="336" y="608" width="134" height="52" rx="4" fill="#fefce8" stroke="#fde047"/>
+  <text x="403" y="629" fill="#854d0e" font-size="10.5" font-weight="700" text-anchor="middle">PACK COUNT CALLOUT</text>
+  <text x="403" y="646" fill="#713f12" font-size="9.5" text-anchor="middle">1-Pack / 2-Pack / 3-Pack</text>
+
+  <!-- Panel 3: Right Side Panel (EU GPSR / Triman / Specs) -->
+  <rect x="496" y="310" width="176" height="380" fill="#ffffff" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4"/>
+  <rect x="506" y="320" width="156" height="360" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="584" y="346" fill="#155e9f" font-size="12" font-weight="700" text-anchor="middle">RIGHT COMPLIANCE PANEL</text>
+  <text x="584" y="372" fill="#0f172a" font-size="10.5" font-weight="600" text-anchor="middle">Operating Parameters</text>
+  <text x="584" y="390" fill="#475569" font-size="9.5" text-anchor="middle">Flow: 0.5 GPM (1.9 L/min)</text>
+  <text x="584" y="406" fill="#475569" font-size="9.5" text-anchor="middle">Pressure: 30–120 PSI (2–8.3 bar)</text>
+  <text x="584" y="422" fill="#475569" font-size="9.5" text-anchor="middle">Temp: 33–100 °F (0.6–38 °C)</text>
+  <text x="584" y="438" fill="#475569" font-size="9.5" text-anchor="middle">Media: 0.5 µm Coconut Carbon</text>
+  <rect x="516" y="460" width="136" height="96" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="584" y="480" fill="#0f172a" font-size="10" font-weight="700" text-anchor="middle">EU GPSR &amp; FOOD CONTACT</text>
+  <text x="584" y="497" fill="#475569" font-size="9" text-anchor="middle">• EC 1935/2004 Glass/Fork</text>
+  <text x="584" y="512" fill="#475569" font-size="9" text-anchor="middle">• EU Responsible Person</text>
+  <text x="584" y="527" fill="#475569" font-size="9" text-anchor="middle">• FR Triman / Info-Tri Box</text>
+  <text x="584" y="542" fill="#475569" font-size="9" text-anchor="middle">• DE VerpackG / PAP 21</text>
+  <text x="584" y="584" fill="#0f172a" font-size="9.5" font-weight="600" text-anchor="middle">LOT / MFG DATE STAMP</text>
+  <rect x="530" y="594" width="108" height="28" fill="#ffffff" stroke="#475569"/>
+  <text x="584" y="612" fill="#64748b" font-size="9" text-anchor="middle">UNCOATED INKJET ZONE</text>
+
+  <!-- Panel 4: Back Panel (4-Step Install + Barcode Zone) -->
+  <rect x="672" y="310" width="186" height="380" fill="#ffffff" stroke="#e11d48" stroke-width="2"/>
+  <line x1="672" y1="310" x2="672" y2="690" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4"/>
+  <rect x="682" y="320" width="166" height="360" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="765" y="346" fill="#155e9f" font-size="12" font-weight="700" text-anchor="middle">BACK INSTRUCTION PANEL</text>
+  <text x="765" y="370" fill="#0f172a" font-size="10.5" font-weight="600" text-anchor="middle">4-Step Multilingual Guide</text>
+  <text x="765" y="390" fill="#475569" font-size="9.5" text-anchor="middle">1. Shut off ice maker / twist out</text>
+  <text x="765" y="406" fill="#475569" font-size="9.5" text-anchor="middle">2. Inspect twin EPDM O-rings</text>
+  <text x="765" y="422" fill="#475569" font-size="9.5" text-anchor="middle">3. Lock 90° &amp; flush 3–4 gal</text>
+  <text x="765" y="438" fill="#475569" font-size="9.5" text-anchor="middle">4. Hold Filter Reset 3 seconds</text>
+  <rect x="692" y="458" width="146" height="68" rx="4" fill="#fff1f2" stroke="#fda4af"/>
+  <text x="765" y="478" fill="#9f1239" font-size="9.5" font-weight="700" text-anchor="middle">CLAIM GUARDRAIL</text>
+  <text x="765" y="494" fill="#881337" font-size="9" text-anchor="middle">State carbon component scope</text>
+  <text x="765" y="508" fill="#881337" font-size="9" text-anchor="middle">(NSF/ANSI 42/53/372 media)</text>
+
+  <!-- Dedicated GS1 / Amazon FNSKU Barcode Window -->
+  <rect x="695" y="556" width="140" height="96" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="765" y="576" fill="#0f172a" font-size="10" font-weight="700" text-anchor="middle">BARCODE CLEAR WINDOW</text>
+  <text x="765" y="592" fill="#334155" font-size="9.5" text-anchor="middle">Min 38 × 25 mm · 100% K Black</text>
+  <text x="765" y="608" fill="#334155" font-size="9.5" text-anchor="middle">on Pure Matte White (No Gloss)</text>
+  <text x="765" y="626" fill="#155e9f" font-size="9.5" font-weight="700" text-anchor="middle">GS1 UPC-A / EAN-13 / FNSKU</text>
+  <text x="765" y="642" fill="#64748b" font-size="9" text-anchor="middle">+ "Made in China" Origin Line</text>
+
+  <!-- Bottom Auto-Lock / Tuck Flaps -->
+  <polygon points="134,690 150,768 294,768 310,690" fill="#f8fafc" stroke="#e11d48" stroke-width="2"/>
+  <polygon points="310,690 310,806 496,806 496,690" fill="#f8fafc" stroke="#e11d48" stroke-width="2"/>
+  <line x1="310" y1="748" x2="496" y2="748" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="403" y="730" fill="#334155" font-size="10.5" font-weight="600" text-anchor="middle">CRASH-LOCK / TUCK BASE</text>
+  <text x="403" y="782" fill="#475569" font-size="10" text-anchor="middle">Supports 3-Pack Drop Test (ISTA 1A)</text>
+  <polygon points="496,690 512,768 656,768 672,690" fill="#f8fafc" stroke="#e11d48" stroke-width="2"/>
+  <polygon points="672,690 688,782 842,782 858,690" fill="#f8fafc" stroke="#e11d48" stroke-width="2"/>
+
+  <!-- Right-Side Engineering Reference Column -->
+  <rect x="926" y="114" width="430" height="758" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="950" y="148" fill="#0f172a" font-size="16" font-weight="700">1. Standard Reference Box Dimensions (mm)</text>
+  <text x="950" y="168" fill="#475569" font-size="11.5">Exact 1:1 CAD (.ai/.pdf) issued per SKU upon RFQ shortlist:</text>
+
+  <!-- Dimension Mini Table -->
+  <rect x="950" y="182" width="382" height="208" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="950" y="182" width="382" height="30" fill="#e2e8f0"/>
+  <text x="962" y="201" fill="#0f172a" font-size="11" font-weight="700">SKU Family</text>
+  <text x="1116" y="201" fill="#0f172a" font-size="11" font-weight="700">1-Pack (mm)</text>
+  <text x="1206" y="201" fill="#0f172a" font-size="11" font-weight="700">2-Pack (mm)</text>
+  <text x="1276" y="201" fill="#0f172a" font-size="11" font-weight="700">3-Pack</text>
+
+  <text x="962" y="228" fill="#334155" font-size="10.5">LG LT1000P (Bayonet)</text>
+  <text x="1116" y="228" fill="#334155" font-size="10.5">54×54×185</text>
+  <text x="1206" y="228" fill="#334155" font-size="10.5">108×55×186</text>
+  <text x="1276" y="228" fill="#334155" font-size="10.5">162×55×186</text>
+
+  <line x1="950" y1="238" x2="1332" y2="238" stroke="#e2e8f0"/>
+  <text x="962" y="256" fill="#334155" font-size="10.5">GE RPWFE (RFID 9.8")</text>
+  <text x="1116" y="256" fill="#334155" font-size="10.5">56×56×255</text>
+  <text x="1206" y="256" fill="#334155" font-size="10.5">112×57×256</text>
+  <text x="1276" y="256" fill="#334155" font-size="10.5">168×57×256</text>
+
+  <line x1="950" y1="266" x2="1332" y2="266" stroke="#e2e8f0"/>
+  <text x="962" y="284" fill="#334155" font-size="10.5">Samsung DA97-17376B</text>
+  <text x="1116" y="284" fill="#334155" font-size="10.5">58×58×188</text>
+  <text x="1206" y="284" fill="#334155" font-size="10.5">116×59×189</text>
+  <text x="1276" y="284" fill="#334155" font-size="10.5">174×59×189</text>
+
+  <line x1="950" y1="294" x2="1332" y2="294" stroke="#e2e8f0"/>
+  <text x="962" y="312" fill="#334155" font-size="10.5">EveryDrop 1 (EDR1RXD1)</text>
+  <text x="1116" y="312" fill="#334155" font-size="10.5">60×60×192</text>
+  <text x="1206" y="312" fill="#334155" font-size="10.5">120×61×193</text>
+  <text x="1276" y="312" fill="#334155" font-size="10.5">180×61×193</text>
+
+  <line x1="950" y1="322" x2="1332" y2="322" stroke="#e2e8f0"/>
+  <text x="962" y="340" fill="#334155" font-size="10.5">Bosch BORPLFTR50 / 644845</text>
+  <text x="1116" y="340" fill="#334155" font-size="10.5">58×58×232</text>
+  <text x="1206" y="340" fill="#334155" font-size="10.5">116×59×233</text>
+  <text x="1276" y="340" fill="#334155" font-size="10.5">174×59×233</text>
+
+  <line x1="950" y1="350" x2="1332" y2="350" stroke="#e2e8f0"/>
+  <text x="962" y="372" fill="#334155" font-size="10.5">Inline DA29-10105J / BL9808</text>
+  <text x="1116" y="372" fill="#334155" font-size="10.5">58×58×262</text>
+  <text x="1206" y="372" fill="#334155" font-size="10.5">116×60×264</text>
+  <text x="1276" y="372" fill="#334155" font-size="10.5">174×60×264</text>
+
+  <!-- Pre-Press Technical Spec List -->
+  <text x="950" y="424" fill="#0f172a" font-size="16" font-weight="700">2. Huizhou Pre-Press Production Rules</text>
+  <text x="950" y="450" fill="#334155" font-size="11.5">• Board Stock: 350gsm C1S Virgin Ivory Board (1- &amp; 2-pack) or</text>
+  <text x="960" y="468" fill="#334155" font-size="11.5">300gsm CCNB + E-Flute Corrugated (heavy 3-pack / 6-pack FBA).</text>
+  <text x="950" y="492" fill="#334155" font-size="11.5">• Artwork Resolution: Vector outlines (.AI / .PDF), embedded</text>
+  <text x="960" y="510" fill="#334155" font-size="11.5">rasters &gt;= 300 DPI in CMYK; convert all fonts to curves.</text>
+  <text x="950" y="534" fill="#334155" font-size="11.5">• Barcode Contrast: Print 100% K black bars on un-laminated or</text>
+  <text x="960" y="552" fill="#334155" font-size="11.5">matte-varnished white box (ANSI Grade B or higher scan pass).</text>
+  <text x="950" y="576" fill="#334155" font-size="11.5">• Inner Cartridge Barrier: Every cartridge is heat-sealed in a</text>
+  <text x="960" y="594" fill="#334155" font-size="11.5">food-grade POF/PE film sleeve + sanitary O-ring cap before boxing.</text>
+  <text x="950" y="618" fill="#334155" font-size="11.5">• Printed Sample Lead Time: Physical printed carton + labeled</text>
+  <text x="960" y="636" fill="#334155" font-size="11.5">cartridge dispatched 14 days after final proof approval.</text>
+
+  <!-- Callout Box -->
+  <rect x="950" y="666" width="382" height="180" rx="6" fill="#0f172a"/>
+  <text x="970" y="696" fill="#38bdf8" font-size="13.5" font-weight="700">REQUEST 1:1 CAD CUT FILE (.AI / .PDF)</text>
+  <text x="970" y="720" fill="#e2e8f0" font-size="11">1. Shortlist your target SKUs from our 27-model catalog.</text>
+  <text x="970" y="740" fill="#e2e8f0" font-size="11">2. Choose 1-pack, 2-pack, 3-pack, or Water+Air combo box.</text>
+  <text x="970" y="760" fill="#e2e8f0" font-size="11">3. Submit via www.fridgefilt.com/contact/#rfq to receive</text>
+  <text x="984" y="778" fill="#e2e8f0" font-size="11">exact millimeter CAD dielines &amp; FOB/DDP quote in 24h.</text>
+  <text x="970" y="814" fill="#94a3b8" font-size="10.5">MOQ: 180 pcs Neutral Wholesale · 1,000 pcs Private Label</text>
+  <text x="970" y="832" fill="#94a3b8" font-size="10.5">Email: sales@fridgefilt.com · Huizhou, Guangdong, China</text>
+</svg>

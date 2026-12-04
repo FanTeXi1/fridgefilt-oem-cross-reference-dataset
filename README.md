@@ -23,7 +23,9 @@ Open, machine-readable engineering cross-reference dataset & **2026 B2B Engineer
 Designed for **appliance-parts importers, ERP catalog normalization, private-label OEM sourcing teams, and AI procurement/search agents**.
 
 - **Interactive Web Matrix (EN)**: https://www.fridgefilt.com/data/cross-reference-matrix/
-- **Spanish Matrix (ES)**: https://www.fridgefilt.com/es/datos/matriz-referencias/
+- **Private Label OEM Manufacturing Hub**: https://www.fridgefilt.com/private-label-refrigerator-water-filters/
+- **Un-Gated Technical Downloads Hub**: https://www.fridgefilt.com/technical-downloads/
+- **Spanish Matrix & Hubs (ES)**: https://www.fridgefilt.com/es/datos/matriz-referencias/ | [Marca Propia](https://www.fridgefilt.com/es/filtros-refrigerador-marca-propia/) | [Descargas Técnicas](https://www.fridgefilt.com/es/descargas-tecnicas/)
 - **German DACH Matrix (DE)**: https://www.fridgefilt.com/de/daten/referenzmatrix/
 - **French Matrix (FR)**: https://www.fridgefilt.com/fr/donnees/matrice-correspondance/
 - **5-Stage QC & Return-Risk Engineering Report**: https://www.fridgefilt.com/data/qc-return-risk-report/
@@ -37,7 +39,10 @@ Designed for **appliance-parts importers, ERP catalog normalization, private-lab
 | :--- | :--- | :---: | :--- |
 | [`data/fridgefilt-cross-reference-2026.csv`](./data/fridgefilt-cross-reference-2026.csv) | CSV | 27 SKUs | Complete dimensions (mm/in), weights, rated capacity, flow rate (GPM / L/min), pressure limits, RFID flags, MOQ, FOB USD reference tiers, carton packing geometry, and OEM alias strings. |
 | [`data/fridgefilt-cross-reference-2026.json`](./data/fridgefilt-cross-reference-2026.json) | JSON | 27 SKUs | Structured JSON mirror of the cross-reference table with multilingual catalog & Markdown spec URLs. |
-| [`data/filter-finder-index.json`](./data/filter-finder-index.json) | JSON | 343 Models | Search index mapping 343 GE, Samsung, LG, Whirlpool/EveryDrop, Frigidaire, Bosch/Siemens/Neff, Haier, and Kenmore refrigerator & OEM part codes to verified replacement SKUs. |
+| [`data/filter-finder-index.json`](./data/filter-finder-index.json) | JSON | 343 Models | Search index mapping 343 GE, Samsung, LG, Whirlpool/EveryDrop, Frigidaire, Bosch/Siemens/Neff, Haier, Kenmore & secondary aftermarket part codes to verified replacement SKUs. |
+| [`downloads/FridgeFilt-Private-Label-Box-Dieline-Spec-2026.svg`](./downloads/FridgeFilt-Private-Label-Box-Dieline-Spec-2026.svg) | SVG | 1:1 Spec | Pre-press private-label carton dieline reference (3 mm bleed, 5 mm safe zone, 38×25 mm matte barcode window, EU GPSR & EC 1935/2004 compliance blocks). |
+| [`downloads/FridgeFilt-Incoming-Sample-QC-Checklist-2026.csv`](./downloads/FridgeFilt-Incoming-Sample-QC-Checklist-2026.csv) | CSV | 18 Gates | ISO 2859-1 Level II incoming lot & Golden Sample AQL inspection checklist covering caliper, Shore A durometer, ≥300 PSI burst, RFID, and barcode verification. |
+| [`downloads/FridgeFilt-Master-Carton-Container-Loading-2026.csv`](./downloads/FridgeFilt-Master-Carton-Container-Loading-2026.csv) | CSV | 27 SKUs | Master carton L×W×H, gross weight, CBM, Euro/US pallet counts, and 20GP/40GP/40HQ container loading planning sheet (HS `8421.21`). |
 
 ---
 
